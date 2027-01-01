@@ -8,7 +8,7 @@ Java 11 or later.
 <dependency>
   <groupId>com.allratestoday</groupId>
   <artifactId>allratestoday</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
 

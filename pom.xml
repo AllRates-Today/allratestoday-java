@@ -3,7 +3,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.allratestoday</groupId>
   <artifactId>allratestoday</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <name>AllRatesToday</name>
   <description>Java client for official exchange rates from central banks and tax authorities, and mid-market rates</description>
   <url>https://allratestoday.com</url>
